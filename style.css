@@ -1,0 +1,39 @@
+body {
+    background-color: bisque;
+    background-repeat: no-repeat;
+}
+
+#judul {
+    font-family: Arial, Helvetica, sans-serif;
+    color: black;
+    text-align: center;
+    margin: 0;
+    font-size: 20pt;
+    background-color: #C1F4C5;
+}
+
+#jd1 {
+    color: aqua;
+    text-align: center;
+}
+
+table {
+    display: inline-block;
+}
+
+.member {
+    width: 100px;
+    display: inline-block;
+}
+
+#mnama,
+#mposisi,
+#mtgl,
+#msub {
+    font-family: 'helvetica neue', helvetica, sans-serif;
+    letter-spacing: 1px;
+    text-transform: uppercase;
+    text-align: center;
+    display: inline-block;
+    cursor: pointer;
+}
